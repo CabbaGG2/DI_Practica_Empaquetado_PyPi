@@ -1,0 +1,2 @@
+[console_scripts]
+lanzador = paquete_ejemplo_CabbaGG.main:main

@@ -1,0 +1,26 @@
+[project]
+name = "paquete_ejemplo_CabbaGG"
+version = "0.0.1"
+authors = [
+    {name = "Jose", email = "jcamara@danielcastelao.org"},
+    {name = "otro", email = "otro@gmail.com"}
+]
+
+description = "Un ejemplo de empaquetado"
+readme = "README.rst"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/CabbaGG2/projectDiEmpaquetado"
+
+#Aqui podemos escribir tantas maneras de lanzar la aplicacion como queramos
+#Asi enlazamos el lanzador con el main.py
+[project.scripts]
+lanzador = "paquete_ejemplo_CabbaGG.main:main"

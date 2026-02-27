@@ -1,0 +1,11 @@
+LICENSE
+README.rst
+pyproject.toml
+src/paquete_ejemplo_CabbaGG/__init__.py
+src/paquete_ejemplo_CabbaGG/main.py
+src/paquete_ejemplo_CabbaGG/operacionesMatematicas.py
+src/paquete_ejemplo_CabbaGG.egg-info/PKG-INFO
+src/paquete_ejemplo_CabbaGG.egg-info/SOURCES.txt
+src/paquete_ejemplo_CabbaGG.egg-info/dependency_links.txt
+src/paquete_ejemplo_CabbaGG.egg-info/entry_points.txt
+src/paquete_ejemplo_CabbaGG.egg-info/top_level.txt

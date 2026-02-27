@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: paquete_ejemplo_CabbaGG
+Version: 0.0.1
+Summary: Un ejemplo de empaquetado
+Author-email: Jose <jcamara@danielcastelao.org>, otro <otro@gmail.com>
+License-Expression: MIT
+Project-URL: Homepage, https://github.com/CabbaGG2/projectDiEmpaquetado
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/x-rst
+License-File: LICENSE
+Dynamic: license-file
+
+Proyecto de Empaquetado
+_______________________
+
+Este es un proyecto simple de empaquetado.
